@@ -2,7 +2,7 @@ $(document).ready(function (){
 
     var movies = [
         {
-            name: "Alien Romulus",
+            name: "Alien Roumulus",
             year: "2024",
             genre: "Sci-Fi",
             rating: "9/10",
@@ -10,29 +10,65 @@ $(document).ready(function (){
         },
 
         {
-            name: "Jurassic Park",
-            year: "1985",
-            genre: "Horror",
-            rating: "8/10",
+            name: "Jurasic Park",
+            year: "1993",
+            genre: "Action",
+            rating: "10/10",
             image: "images/sub-buzz-817-1649105149-10.webp"
         },
 
 
         {
-            name: "Guardians Of The Galaxy",
-            year: "2019",
-            genre: "Sci-Fi",
+            name: "Guardians of the Galaxy",
+            year: "2018",
+            genre: "Super Hero",
             rating: "7/10",
             image: "images/IMG_5878-scaled.jpeg"
         },
 
         {
             name: "The Thing",
-            year: "1981",
-            genre: "Hrror",
+            year: "1982",
+            genre: "Horror",
             rating: "9/10",
-            image: "images/images/2298.webp"
-        }
+            image: "images/2298.webp"
+        },
+
+        {
+            name: "Jaws",
+            year: "2018",
+            genre: "Thriller",
+            rating: "7/10",
+            image: "images/OIP.webp"
+        },
+
+        {
+            name: "Scream",
+            year: "2018",
+            genre: "Horror",
+            rating: "7/10",
+            image: "images/OIP (1).webp"
+        },
+
+        {
+            name: "Avenger",
+            year: "2018",
+            genre: "Super Hero",
+            rating: "7/10",
+            image: "images/IMG_1887-scaled.jpeg"
+        },
+
+
+        {
+            name: "Avatar: The Way Of Water",
+            year: "2018",
+            genre: "Sci-Fi",
+            rating: "8/10",
+            image: "images/hDK1AUOoOITVdaAd6agkKf7g4L4.webp"
+        },
+
+             
+
     ];
  function displayMovies(list) {
 
